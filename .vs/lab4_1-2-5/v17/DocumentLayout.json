@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E63CB91-A963-44C4-9DC7-680EA98B3C51}|task1\\task1.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\supporthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E63CB91-A963-44C4-9DC7-680EA98B3C51}|task1\\task1.csproj|solutionrelative:task1\\supporthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\runway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|solutionrelative:task2\\runway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\icommandcentre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|solutionrelative:task2\\icommandcentre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97642706-228A-463B-B383-BC9607E98C24}|task5\\task5.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97642706-228A-463B-B383-BC9607E98C24}|task5\\task5.csproj|solutionrelative:task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\commandcentre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|solutionrelative:task2\\commandcentre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|solutionrelative:task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E63CB91-A963-44C4-9DC7-680EA98B3C51}|task1\\task1.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\handlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E63CB91-A963-44C4-9DC7-680EA98B3C51}|task1\\task1.csproj|solutionrelative:task1\\handlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E63CB91-A963-44C4-9DC7-680EA98B3C51}|task1\\task1.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\task1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0E63CB91-A963-44C4-9DC7-680EA98B3C51}|task1\\task1.csproj|solutionrelative:task1\\task1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|solutionrelative:task2\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\task2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A2A0CCD-DE82-4C11-B524-ECC94390FDEC}|task2\\task2.csproj|solutionrelative:task2\\task2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E63CB91-A963-44C4-9DC7-680EA98B3C51}|task1\\task1.csproj|c:\\2025-2026\\2\u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E63CB91-A963-44C4-9DC7-680EA98B3C51}|task1\\task1.csproj|solutionrelative:task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SupportHandler.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\SupportHandler.cs",
+              "RelativeDocumentMoniker": "task1\\SupportHandler.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\SupportHandler.cs",
+              "RelativeToolTip": "task1\\SupportHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:04:47.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "task1",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\task1.csproj",
+              "RelativeDocumentMoniker": "task1\\task1.csproj",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\task1.csproj",
+              "RelativeToolTip": "task1\\task1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-21T08:04:41.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Runway.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\Runway.cs",
+              "RelativeDocumentMoniker": "task2\\Runway.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\Runway.cs",
+              "RelativeToolTip": "task2\\Runway.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:04:26.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICommandCentre.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\ICommandCentre.cs",
+              "RelativeDocumentMoniker": "task2\\ICommandCentre.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\ICommandCentre.cs",
+              "RelativeToolTip": "task2\\ICommandCentre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:03:50.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CommandCentre.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\CommandCentre.cs",
+              "RelativeDocumentMoniker": "task2\\CommandCentre.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\CommandCentre.cs",
+              "RelativeToolTip": "task2\\CommandCentre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:03:24.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Aircraft.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\Aircraft.cs",
+              "RelativeDocumentMoniker": "task2\\Aircraft.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\Aircraft.cs",
+              "RelativeToolTip": "task2\\Aircraft.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:03:14.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "task2",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\task2.csproj",
+              "RelativeDocumentMoniker": "task2\\task2.csproj",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\task2.csproj",
+              "RelativeToolTip": "task2\\task2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-21T08:03:10.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task5\\Program.cs",
+              "RelativeDocumentMoniker": "task5\\Program.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task5\\Program.cs",
+              "RelativeToolTip": "task5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T23:11:02.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Handlers.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\Handlers.cs",
+              "RelativeDocumentMoniker": "task1\\Handlers.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\Handlers.cs",
+              "RelativeToolTip": "task1\\Handlers.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAcwI8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T22:11:08.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\Program.cs",
+              "RelativeDocumentMoniker": "task1\\Program.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task1\\Program.cs",
+              "RelativeToolTip": "task1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T21:47:57.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\Program.cs",
+              "RelativeDocumentMoniker": "task2\\Program.cs",
+              "ToolTip": "C:\\2025-2026\\2\u0421\u0435\u043C\u0435\u0441\u0442\u0440\\\u043A\u043F\u0437\\4\\lab4_1-2-5\\task2\\Program.cs",
+              "RelativeToolTip": "task2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T21:32:19.321Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

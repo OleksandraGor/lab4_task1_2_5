@@ -1,0 +1,14 @@
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\bin\Debug\net8.0\task1.exe
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\bin\Debug\net8.0\task1.deps.json
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\bin\Debug\net8.0\task1.runtimeconfig.json
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\bin\Debug\net8.0\task1.dll
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\bin\Debug\net8.0\task1.pdb
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\task1.GeneratedMSBuildEditorConfig.editorconfig
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\task1.AssemblyInfoInputs.cache
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\task1.AssemblyInfo.cs
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\task1.csproj.CoreCompileInputs.cache
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\task1.dll
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\refint\task1.dll
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\task1.pdb
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\task1.genruntimeconfig.cache
+C:\2025-2026\2Семестр\кпз\4\lab4_1-2-5\task1\obj\Debug\net8.0\ref\task1.dll
